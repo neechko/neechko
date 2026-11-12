@@ -31,7 +31,7 @@ Here are some ideas to get you started:
 
 ## About Me
 
-I am a beginner who recently started this journey, currently building Discord bots with AI and third-party API integrations. One of my projects is **Mokachan**, a Gemini-based AI companion bot that also features an automatic anime character claiming system powered by the AniList API. I am interested in backend development, automation, and connecting different APIs together.
+Hello everyone! I’m a beginner just starting out on this journey. Currently, I’m developing a Discord bot that integrates AI and various third-party APIs. One of my projects is "Mokachan," an AI-powered companion bot (using Gemini) that features an automated anime character-claiming system via the AniList API. I have a keen interest in backend development, automation, and connecting different APIs together.
 
 ## Tech Stack
 
