@@ -55,10 +55,10 @@ Hello everyone! I’m a beginner just starting out on this journey. Currently, I
 
 ## Featured Project
 
-**Mokachan**
-A Discord bot with an AI companion (using rolling summaries and memory facts instead of raw chat history) and an automatic anime character claiming system powered by the AniList API. All data is stored in SQLite, with new tables created automatically the first time the bot runs.
+**mokachan**
+a discord bot with an ai companion (using rolling summaries and memory facts instead of raw chat history) and an automatic anime character claiming system powered by the AniList API.
 
-`Node.js` `Gemini API` `AniList API` `LRCLIB API` `SQLite`
+`Node.js` `AniList API` `LRCLIB API` 
 
 ## Connect
 
